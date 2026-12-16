@@ -97,21 +97,49 @@ SAP EWM, ABAP, SAP HANA, warehouse automation and enterprise integrations.
 ![DataGrip](https://img.shields.io/badge/DataGrip-0D1117?style=flat-square&logo=datagrip&logoColor=C4E879)
 ![Xcode](https://img.shields.io/badge/Xcode-0D1117?style=flat-square&logo=xcode&logoColor=C4E879)
 
-## Engineering Labs
+## Engineering Principles
 
-Personal laboratories for continuous learning through practical implementations, comparative programming, benchmarks and experiments.
+### <img src="./assets/principles/fundamentals.svg" width="22" height="22" alt=""> Fundamentals First
 
-- C Core — memory, low-level programming and systems fundamentals.
-- C++ Core — modern C++, STL and systems engineering.
-- Python Core — language internals, concurrency and software engineering.
-- Comparative Programming — experiments across C, C++ and Python.
+Understand the underlying principles before using abstractions.
 
-## Research interests
+### <img src="./assets/principles/building.svg" width="22" height="22" alt=""> Learning by Building
 
-- Local AI systems, retrieval-augmented generation and autonomous agents.
-- Neural network architectures and reinforcement learning.
-- Warehouse engineering, simulation and optimization.
-- Audio software and digital instruments.
+Turn theoretical knowledge into practical engineering solutions.
+
+### <img src="./assets/principles/research.svg" width="22" height="22" alt=""> Research & Experimentation
+
+Explore, measure, compare and validate technical decisions.
+
+### <img src="./assets/principles/performance.svg" width="22" height="22" alt=""> Performance & Reliability
+
+Build efficient, maintainable and reliable systems.
+
+### <img src="./assets/principles/learning.svg" width="22" height="22" alt=""> Continuous Learning
+
+Develop engineering expertise through consistent practice.
+
+## Research & Development
+
+### <img src="./assets/research/runtime.svg" width="22" height="22" alt=""> Language Internals & Runtime Systems
+
+Programming language internals, memory models and execution environments.
+
+### <img src="./assets/research/neural.svg" width="22" height="22" alt=""> Neural Network Architectures
+
+Deep learning, transformers and reinforcement learning.
+
+### <img src="./assets/research/agents.svg" width="22" height="22" alt=""> Intelligent Agent Systems
+
+Agent architectures, shared memory, local LLMs and RAG.
+
+### <img src="./assets/research/warehouse.svg" width="22" height="22" alt=""> Enterprise & Warehouse Systems
+
+Warehouse simulation, process optimization and SAP engineering.
+
+### <img src="./assets/research/audio.svg" width="22" height="22" alt=""> Digital Audio Engineering
+
+Audio processing, virtual instruments and software experimentation.
 
 ---
 
