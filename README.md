@@ -8,11 +8,17 @@ Software engineering, applied research, and hands-on experimentation. My profess
 
 ## Engineering domains
 
-| Domain | Focus |
-| --- | --- |
-| **Software Engineering** | Computer science, algorithms, data structures, systems programming, concurrency, backend development and system design |
-| **ML/DL & AI Engineering** | Machine learning, neural networks, reinforcement learning, LLMs, RAG and AI agents |
-| **SAP Engineering** | SAP EWM, ABAP, SAP HANA, warehouse automation and enterprise integrations |
+### <img src="./assets/domains/software.svg" width="22" height="22" alt=""> Software Engineering
+
+Computer science, algorithms, data structures, systems programming, concurrency, backend development and system design.
+
+### <img src="./assets/domains/ai.svg" width="22" height="22" alt=""> ML/DL & AI Engineering
+
+Machine learning, neural networks, reinforcement learning, LLMs, RAG and AI agents.
+
+### <img src="./assets/domains/sap.svg" width="22" height="22" alt=""> SAP Engineering
+
+SAP EWM, ABAP, SAP HANA, warehouse automation and enterprise integrations.
 
 ## Technology stack
 
@@ -30,7 +36,7 @@ Software engineering, applied research, and hands-on experimentation. My profess
 ![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=C4E879)
 ![SciPy](https://img.shields.io/badge/SciPy-0D1117?style=flat-square&logo=scipy&logoColor=C4E879)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNDNEU4NzkiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDN2MThoMThNNiAxNmw1LTcgNCA0IDYtOCIvPjxjaXJjbGUgY3g9IjExIiBjeT0iOSIgcj0iMSIvPjwvc3ZnPg%3D%3D&logoColor=C4E879)
-![Scikit-learn](https://img.shields.io/badge/Scikit-learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=C4E879)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=C4E879)
 ![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=C4E879)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=flat-square&logo=tensorflow&logoColor=C4E879)
 ![Keras](https://img.shields.io/badge/Keras-0D1117?style=flat-square&logo=keras&logoColor=C4E879)
