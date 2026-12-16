@@ -1,7 +1,6 @@
-<h1 align="center">Yuri Zheltkov</h1>
-<p align="center"><strong>Software Engineering · ML/DL &amp; AI Engineering · SAP Engineering</strong></p>
-
-<p align="center"><em>Learn. Experiment. Engineer.</em></p>
+<p align="center">
+  <img src="./profile-banner.jpg" alt="Yuri Zheltkov — Software Engineering · ML/DL &amp; AI Engineering · SAP Engineering" width="100%">
+</p>
 
 ## About me
 
